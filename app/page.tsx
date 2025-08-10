@@ -1,4 +1,3 @@
-import { useState, useEffect } from "react";
 import { Card } from "./card";
 
 export type Advice = {
